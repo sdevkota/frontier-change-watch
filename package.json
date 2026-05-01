@@ -1,0 +1,30 @@
+{
+  "name": "@open-ai-civic/frontier-change-watch",
+  "version": "1.0.0",
+  "description": "Track behavior changes across model versions and prompt releases. Model providers update behavior, safety, latency, and pricing, but downstream teams often discover regressions only after users do.",
+  "license": "MIT",
+  "private": false,
+  "bin": {
+    "frontier-change-watch": "./src/cli.js"
+  },
+  "scripts": {
+    "start": "node src/cli.js",
+    "test": "node test/smoke.js"
+  },
+  "keywords": [
+    "ai",
+    "agents",
+    "open-source",
+    "governance",
+    "safety",
+    "frontier-change-watch"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/YOUR_GITHUB_USERNAME/frontier-change-watch.git"
+  },
+  "bugs": {
+    "url": "https://github.com/YOUR_GITHUB_USERNAME/frontier-change-watch/issues"
+  },
+  "homepage": "https://YOUR_GITHUB_USERNAME.github.io/frontier-change-watch/"
+}
